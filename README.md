@@ -144,6 +144,13 @@ new ForceGraphAR(<domElement>, { configOptions })
 | <b>onNodeClick</b>([<i>fn</i>]) | Callback function for node click events. The node object is included as sole argument. | - |
 | <b>onLinkClick</b>([<i>fn</i>]) | Callback function for link click events. The link object is included as sole argument. | - |
 
+### Render control
+
+| Method | Description | Default |
+| --- | --- | :--: |
+| <b>optimizeNodeRendering</b>([<i>boolean</i>, <i>str</i> or <i>fn</i>]) | Node accessor function, attribute or boolean to opt default nodes into `InstancedMesh` bundling to improve rendering performance. | `false` |
+| <b>optimizeLinkRendering</b>([<i>boolean</i>, <i>str</i> or <i>fn</i>]) | Link accessor function, attribute or boolean to opt default links and directional arrows/particles into shared draw calls to improve rendering performance. | `false` |
+
 ### Force engine configuration
 
 | Method | Description | Default |

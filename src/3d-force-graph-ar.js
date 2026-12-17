@@ -55,6 +55,8 @@ export default Kapsule({
     linkDirectionalParticleColor: {},
     linkDirectionalParticleResolution: { default: 4 }, // how many slice segments in the particle sphere's circumference
     linkDirectionalParticleThreeObject: {},
+    optimizeNodeRendering: { default: false },
+    optimizeLinkRendering: { default: false },
     onNodeHover: {},
     onNodeClick: {},
     onLinkHover: {},
@@ -184,6 +186,8 @@ export default Kapsule({
       'linkDirectionalParticleColor',
       'linkDirectionalParticleResolution',
       'linkDirectionalParticleThreeObject',
+      'optimizeNodeRendering',
+      'optimizeLinkRendering',
       'onNodeHover',
       'onNodeClick',
       'onLinkHover',

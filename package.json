@@ -43,20 +43,21 @@
     "dist/**/*"
   ],
   "dependencies": {
-    "aframe-forcegraph-component": "3",
+    "aframe-forcegraph-component": "^3.4",
     "kapsule": "^1.16"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.0",
-    "@babel/preset-env": "^7.28.0",
-    "@rollup/plugin-babel": "^6.0.4",
-    "@rollup/plugin-commonjs": "^28.0.6",
-    "@rollup/plugin-node-resolve": "^16.0.1",
-    "@rollup/plugin-terser": "^0.4.4",
-    "rimraf": "^6.0.1",
-    "rollup": "^4.44.1",
-    "rollup-plugin-dts": "^6.2.1",
-    "typescript": "^5.8.3"
+    "@babel/core": "^8.1.8",
+    "@babel/preset-env": "^8.1.5",
+    "@rollup/plugin-babel": "^7.2.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
+    "@typescript/typescript6": "^6.0.2",
+    "rimraf": "^6.1.5",
+    "rollup": "^5.0.2",
+    "rollup-plugin-dts": "^6.5.1",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=12"
